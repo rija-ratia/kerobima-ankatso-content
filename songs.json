@@ -1,7 +1,7 @@
 {
-  "version": 0,
-  "lastUpdatedAt": "2026-09-25T00:00:00.000Z",
-  "releaseNote": "",
+  "version": 1.0.1,
+  "lastUpdatedAt": "2026-09-22T00:00:00.000Z",
+  "releaseNote": "Nampidirina ny hira vaovao sy partition ary instruments vaovao.",
   "albums": [
     {
       "id": "album-2024",
@@ -13,11 +13,6 @@
       "id": "album-gloire-a-dieu",
       "name": "Gloire à Dieu",
       "year": 2022
-    },
-    {
-      "id": "JESOSY TSARA",
-      "name": "JESOSY TSARA",
-      "year": 2022
     }
   ],
   "songs": [
@@ -27,8 +22,8 @@
       "albumId": "album-2024",
       "trackNumber": 1,
       "lyrics": "Jésus, lumière du monde,\nBrille sur nos chemins obscurs.\nEn toi nulle ombre ne demeure,\nTa clarté chasse nos peurs.",
-      "pdfUrl": "https://raw.githubusercontent.com/kerobima-ankatso/partitions/main/album-2024/jesus-lumiere-du-monde.pdf",
-      "audioUrl": "https://drive.google.com/uc?id=PLACEHOLDER_AUDIO_1"
+      "pdfUrl": "scores/jesus-lumiere-du-monde.pdf",
+      "audioUrl": "audio/jesus-lumiere-du-monde.mp3"
     },
     {
       "id": "song-marche-a-la-lumiere",
@@ -36,7 +31,7 @@
       "albumId": "album-2024",
       "trackNumber": 2,
       "lyrics": "Marche à la lumière,\nNe crains plus la nuit.\nLe Seigneur est ton berger,\nIl éclaire ton chemin.",
-      "pdfUrl": "https://raw.githubusercontent.com/kerobima-ankatso/partitions/main/album-2024/marche-a-la-lumiere.pdf"
+      "pdfUrl": "scores/marche-a-la-lumiere.pdf"
     },
     {
       "id": "song-tu-es-la-lumiere",
@@ -44,7 +39,7 @@
       "albumId": "album-gloire-a-dieu",
       "trackNumber": 1,
       "lyrics": "Tu es la lumière,\nGloire à ton saint nom.\nDevant toi je m'incline,\nEt je chante ta bonté.",
-      "audioUrl": "https://drive.google.com/uc?id=PLACEHOLDER_AUDIO_2"
+      "audioUrl": "audio/tu-es-la-lumiere.mp3"
     },
     {
       "id": "song-louez-le-seigneur",
@@ -52,15 +47,15 @@
       "albumId": "album-gloire-a-dieu",
       "trackNumber": 2,
       "lyrics": "Louez le Seigneur, ô mon âme,\nMarchons dans la lumière du Seigneur.\nChantons sa gloire sans cesse,\nD'un seul cœur, d'une seule voix.",
-      "pdfUrl": "https://raw.githubusercontent.com/kerobima-ankatso/partitions/main/album-gloire-a-dieu/louez-le-seigneur.pdf",
-      "audioUrl": "https://drive.google.com/uc?id=PLACEHOLDER_AUDIO_3"
+      "pdfUrl": "scores/louez-le-seigneur.pdf",
+      "audioUrl": "audio/louez-le-seigneur.mp3"
     },
     {
       "id": "song-dans-ta-presence",
       "title": "Dans ta présence",
       "lyrics": "Dans ta présence, ô Seigneur,\nTa lumière guide mes pas.\nJe me repose en toi,\nEn paix, jour après jour.",
-      "pdfUrl": "https://raw.githubusercontent.com/kerobima-ankatso/partitions/main/hors-album/dans-ta-presence.pdf",
-      "audioUrl": "https://drive.google.com/uc?id=PLACEHOLDER_AUDIO_4"
+      "pdfUrl": "scores/dans-ta-presence.pdf",
+      "audioUrl": "audio/dans-ta-presence.mp3"
     },
     {
       "id": "song-mitsangana-mihazava",
